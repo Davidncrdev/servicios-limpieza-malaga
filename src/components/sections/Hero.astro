@@ -1,0 +1,25 @@
+---
+import Button from "../ui/Button.jsx";
+---
+<section class="h-screen bg-primary text-white flex flex-col items-center justify-center text-center px-6">
+  <h1 class="text-5xl font-extrabold mb-4 max-w-4xl leading-tight">
+    Limpieza Profesional en Málaga
+  </h1>
+  <p class="text-xl mb-8 max-w-2xl text-gray-200">
+    Servicios integrales de limpieza para domicilios, oficinas y comunidades.
+  </p>
+  <div class="flex gap-6">
+    <Button
+      onClick={() => document.getElementById('contacto')?.scrollIntoView({ behavior: 'smooth' })}
+      variant="primary"
+    >
+      Solicitar Presupuesto
+    </Button>
+    <Button
+      onClick={() => document.getElementById('servicios')?.scrollIntoView({ behavior: 'smooth' })}
+      variant="secondary"
+    >
+      Ver Servicios
+    </Button>
+  </div>
+</section>
